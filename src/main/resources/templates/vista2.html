@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Vista2</title>
+</head>
+<body>
+<h1>Tabla de Datos</h1>
+<table>
+    <thead>
+    <tr>
+        <th>Nombre</th>
+        <th>Numero Letras</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="i : ${#numbers.sequence(0, amigos.size() - 1)}">
+        <td th:text="${amigos[i]}"></td>
+        <td th:text="${numeros[i]}"></td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

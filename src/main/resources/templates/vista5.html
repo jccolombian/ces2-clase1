@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>vista5</title>
+</head>
+<body>
+<div>Nacional</div>
+<div th:if="${nacional1.isEmpty()}">
+    <p>No hay personas en la lista de nacional que empiecen con N</p>
+</div>
+
+<div th:if="${!nacional1.isEmpty()}">
+    <ul>
+        <li th:each="persona : ${nacional1}" th:text="${persona}"></li>
+    </ul>
+</div>
+
+<div th:if="${nacional2.isEmpty()}">
+    <p>No hay personas en la lista de nacional que empiecen con B</p>
+</div>
+
+<div th:if="${!nacional2.isEmpty()}">
+    <ul>
+        <li th:each="persona : ${nacional2}" th:text="${persona}"></li>
+    </ul>
+</div>
+
+</body>
+</html>

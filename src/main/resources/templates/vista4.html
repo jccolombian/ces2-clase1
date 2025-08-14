@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http:www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>vista4</title>
+</head>
+<body>
+<div>Nacional</div>
+  <div th:if="${nacional.isEmpty()}">
+    <p>No hay personas en la lista de nacional</p>
+  </div>
+
+  <div th:if="${!nacional.isEmpty()}">
+    <ul>
+      <li th:each="persona : ${nacional}" th:text="${persona}"></li>
+    </ul>
+  </div>
+<div>Medellin</div>
+<div th:if="${medellin.isEmpty()}">
+  <p>No hay personas en la lista de medellin</p>
+</div>
+
+<div th:if="${!medellin.isEmpty()}">
+  <ul>
+    <li th:each="persona : ${medellin}" th:text="${persona}"></li>
+  </ul>
+</div>
+<div>Envigado</div>
+<div th:if="${envigado.isEmpty()}">
+  <p>No hay personas en la lista de envigado</p>
+</div>
+
+<div th:if="${!envigado.isEmpty()}">
+  <ul>
+    <li th:each="persona : ${envigado}" th:text="${persona}"></li>
+  </ul>
+</div>
+
+</body>
+</html>
